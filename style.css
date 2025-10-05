@@ -1,0 +1,21 @@
+body {
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2 {
+    color: #222;
+}
+
+.dive, .dive2 {
+    border: 2px solid #333;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 50px auto;
+    width: 60%;
+    background: #fff;
+    box-shadow: 3px 3px 10px rgba(0,0,0,0.2);
+}
